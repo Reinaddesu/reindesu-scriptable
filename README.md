@@ -1,5 +1,5 @@
 # reindesu-scriptable
-An archive for the Scriptable widgets I use 
+An archive for the (vibecoded) Scriptable widgets I use
 
 # Preview
 
